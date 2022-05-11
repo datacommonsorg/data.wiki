@@ -14,7 +14,7 @@ Data Commons is a single graph that reconciles references to the same entities a
 
 As part of the first step, we identify how the locations/places/entities and variables/properties in the dataset will get mapped. 
 
-* For locations/places, we can use any of (in preferred order):  global identifiers (like FIPS), geo info (lat/lng, geo boundary), names. It depends on how the dataset identifies the locations.
+* For locations/places, we can use the following (in preferred order):  global identifiers (like FIPS), geo info (lat/lng, geo boundary), qualified names.  The approach we use depends on how the locations appear in the dataset.
 
 * For variables, we either need to find already existing schema in Data Commons (from existing statistical variables [here](https://datacommons.org/tools/statvar)), or add new StatisticalVariable nodes along with core schema (new `Class`, `Property`, `Enumeration` nodes) as necessary.
 
